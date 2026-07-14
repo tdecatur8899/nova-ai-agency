@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Nova AI</title>
+  <meta name="description" content="Get in touch with Nova AI. Tell us about the busywork you'd love to automate and we'll show you where AI agents can help." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">N</span> Nova AI</a>
+      <div class="nav-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#process">Process</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn btn-primary">Get started</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <span class="badge"><span class="dot"></span> Contact us</span>
+      <h1>Let's talk about what you want to automate</h1>
+      <p>Tell us what's slowing your team down. We'll show you where AI agents can take over — no obligation, no jargon.</p>
+    </div>
+  </header>
+
+  <section style="padding-top: 40px;">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-form-wrap">
+          <form class="contact-form" action="mailto:hello@novaai.example" method="post" enctype="text/plain">
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" placeholder="Company name" />
+            </div>
+            <div class="field">
+              <label for="topic">What can we help with?</label>
+              <select id="topic" name="topic">
+                <option value="custom-agents">Custom AI agents</option>
+                <option value="workflow-automation">Workflow automation</option>
+                <option value="integration">Systems integration</option>
+                <option value="knowledge-assistant">Knowledge assistant</option>
+                <option value="prototype">Rapid prototype</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Tell us about your project</label>
+              <textarea id="message" name="message" rows="5" placeholder="What process would you love to hand off to an AI agent?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message →</button>
+          </form>
+        </div>
+
+        <aside class="contact-aside">
+          <div class="card contact-card">
+            <div class="icon">✉️</div>
+            <h3>Email</h3>
+            <p>Prefer email? Reach us directly and we'll reply within one business day.</p>
+            <a href="mailto:hello@novaai.example" class="contact-link">hello@novaai.example</a>
+          </div>
+          <div class="card contact-card">
+            <div class="icon">📅</div>
+            <h3>Book a consult</h3>
+            <p>Grab a free 30-minute call to explore where AI agents fit your workflows.</p>
+            <a href="mailto:hello@novaai.example?subject=Book%20a%20consult" class="contact-link">Schedule a call</a>
+          </div>
+          <div class="card contact-card">
+            <div class="icon">⏱️</div>
+            <h3>Response time</h3>
+            <p>We keep it fast — expect a reply within one business day, usually sooner.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">N</span> Nova AI</a>
+      <div class="footer-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#process">Process</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>© 2026 Nova AI. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
